@@ -15,6 +15,7 @@ artes/metadados via ScreenScraper.
 | `advance/` | Código-fonte completo (menu, lib, drivers de vídeo/áudio/input, SDL, Windows, Linux, DOS) |
 | `contrib/` | Fontes e extras do menu (fontes bitmap/TTF, hiscore) |
 | `EXTRAS/` | Scripts de compilação e DLLs de runtime (SDL, FreeType, Expat, zlib) |
+| `bin/`, `include/`, `lib/`, `share/`, `mingw32/`, `info/`, `doc/`, `man/` | Compilador MinGW completo do kit, para compilar direto do repositório |
 | `support/` | Scripts auxiliares de execução |
 | `Makefile`, `configure`, `*.bat` | Sistema de build |
 | `DOCUMENTACAO_ADVMENU_PLUS.md` | Documentação oficial detalhada |
@@ -22,14 +23,12 @@ artes/metadados via ScreenScraper.
 
 ## Como compilar (Windows)
 
-O projeto é compilado com **MinGW (GCC para Windows)**. O kit completo usado
-pelo autor inclui o compilador nas pastas `bin/`, `include/`, `lib/`, `share/`
-e `mingw32/` ao lado do fonte; por tamanho (mais de 200 MB e milhares de
-arquivos binários), o compilador **não está versionado neste repositório** —
-instale o MinGW e deixe o `mingw32-make.exe` no `PATH` (ou copie as pastas do
-compilador para a raiz do projeto, como no kit original).
+O projeto é compilado com **MinGW (GCC para Windows)** e o compilador
+completo já vem neste repositório, nas pastas `bin/`, `include/`, `lib/`,
+`share/`, `mingw32/`, `info/`, `doc/` e `man/`, ao lado do código-fonte.
+Não precisa instalar outro MinGW: clone o repositório e compile direto.
 
-Com o compilador no lugar, na raiz do projeto:
+Na raiz do projeto:
 
 1. `01 - Limpar e Compilar.bat` — limpa e compila tudo;
 2. ou `03 - Compilar.bat` — só compila;
